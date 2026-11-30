@@ -26,9 +26,11 @@ export default function ProfilePanel({ onOpenApp }: ProfilePanelProps) {
       <span className="absolute -right-16 -top-20 h-64 w-64 rounded-full bg-[#38bdf8]/30 blur-3xl" />
       <span className="absolute -bottom-24 -left-10 h-64 w-64 rounded-full bg-[#7c3aed]/30 blur-3xl" />
       <div className="relative flex h-full flex-col">
-        <div className="flex items-center gap-2 text-[9.5px] font-semibold uppercase tracking-[0.16em] text-white/55">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[9.5px] font-semibold uppercase tracking-[0.16em] text-white/55">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.9)]" />
-          Open to remote · {profile.location}
+          <span>{profile.availability.replace(/\.$/, "")}</span>
+          <span className="text-white/25">·</span>
+          <span className="text-white/35">{profile.location}</span>
         </div>
 
         <div className="mt-5 flex items-start gap-4">

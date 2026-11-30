@@ -37,10 +37,10 @@ export default function AboutApp({ onOpenApp }: AboutAppProps) {
         <p className="mt-1 max-w-[290px] text-[12.5px] leading-snug text-white/55">
           {profile.title}
         </p>
-        <div className="mt-2 flex items-center gap-1.5 text-[11.5px] text-white/45">
+        <div className="mt-2 flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 text-[11.5px] text-white/45">
           <span>{profile.location}</span>
           <span className="h-1 w-1 rounded-full bg-white/25" />
-          <span className="text-emerald-300/80">Open to remote</span>
+          <span className="text-emerald-300/80">{profile.availability}</span>
         </div>
       </div>
 

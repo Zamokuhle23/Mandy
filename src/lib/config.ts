@@ -353,7 +353,7 @@ export const portfolio: Portfolio = {
       app: "contact",
       appName: "Contact",
       time: "now",
-      title: "Open to remote roles",
+      title: "Open to remote opportunities worldwide",
       body: "Software Engineer · AI Engineer · available worldwide.",
     },
     {

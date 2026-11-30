@@ -64,9 +64,9 @@ export default function MenuBar({ now, onOpenApp }: MenuBarProps) {
         </nav>
 
         <div className="ml-auto flex items-center gap-2.5 text-white/55">
-          <span className="hidden items-center gap-1.5 text-[10.5px] font-medium text-emerald-200/80 lg:flex">
+          <span className="hidden items-center gap-1.5 whitespace-nowrap text-[10.5px] font-medium text-emerald-200/80 lg:flex">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-300" />
-            Open to remote
+            {profile.availability.replace(/\.$/, "")}
           </span>
 
           <a

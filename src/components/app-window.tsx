@@ -2,15 +2,8 @@
 
 import { useState } from "react";
 import type { AppId } from "@/lib/types";
+import AppContent from "./app-content";
 import { appVisuals, AppTile } from "./app-visuals";
-import AboutApp from "./apps/about";
-import ContactApp from "./apps/contact";
-import ExperienceApp from "./apps/experience";
-import GitHubApp from "./apps/github";
-import OpenSourceApp from "./apps/open-source";
-import ProjectsApp from "./apps/projects";
-import ResumeApp from "./apps/resume";
-import SkillsApp from "./apps/skills";
 
 type AppWindowProps = {
   app: AppId;
@@ -73,14 +66,7 @@ export default function AppWindow({
 
       <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto bg-[#0a0c12]">
         <div className="mx-auto min-h-full w-full max-w-[920px] bg-[radial-gradient(120%_60%_at_15%_0%,rgba(56,189,248,0.09),transparent_60%)] px-5 pb-10 pt-5 sm:px-7 sm:pt-6">
-          {app === "about" ? <AboutApp onOpenApp={onOpenApp} /> : null}
-          {app === "projects" ? <ProjectsApp /> : null}
-          {app === "github" ? <GitHubApp onOpenApp={onOpenApp} /> : null}
-          {app === "resume" ? <ResumeApp /> : null}
-          {app === "skills" ? <SkillsApp /> : null}
-          {app === "experience" ? <ExperienceApp /> : null}
-          {app === "contact" ? <ContactApp notify={notify} /> : null}
-          {app === "opensource" ? <OpenSourceApp /> : null}
+          <AppContent app={app} onOpenApp={onOpenApp} notify={notify} />
         </div>
       </div>
     </div>
