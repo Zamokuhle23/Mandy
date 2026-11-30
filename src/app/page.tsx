@@ -1,10 +1,12 @@
-import Phone from "@/components/phone";
+import Desktop from "@/components/desktop";
 import { ContentProvider } from "@/lib/content-context";
+
+export const instant = false;
 
 export default function Home() {
   return (
     <ContentProvider>
-      <Phone />
+      <Desktop />
     </ContentProvider>
   );
 }

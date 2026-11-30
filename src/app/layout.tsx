@@ -4,15 +4,25 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Mandy",
-    template: "%s · Mandy",
+    default: "Zamokuhle Masondo — Software Engineer & AI Engineer",
+    template: "%s · Zamokuhle Masondo",
   },
   description:
-    "Mandy — new pieces, photos, and quick orders on WhatsApp.",
-  applicationName: "Mandy",
+    "Interactive portfolio of Zamokuhle Masondo — Software Engineer, AI Engineer and Python Developer. Explore projects, experience, skills, resume and contact details.",
+  applicationName: "Zamokuhle Masondo",
+  authors: [{ name: "Zamokuhle Masondo" }],
+  creator: "Zamokuhle Masondo",
+  keywords: [
+    "Zamokuhle Masondo",
+    "Software Engineer",
+    "AI Engineer",
+    "Python Developer",
+    "LLM Engineer",
+    "Backend Engineer",
+  ],
   appleWebApp: {
     capable: true,
-    title: "Mandy",
+    title: "Zamokuhle",
     statusBarStyle: "black-translucent",
   },
   formatDetection: {
@@ -21,20 +31,22 @@ export const metadata: Metadata = {
     address: false,
   },
   openGraph: {
-    title: "Mandy",
-    description: "New pieces, photos, and quick orders on WhatsApp.",
+    title: "Zamokuhle Masondo — Software Engineer & AI Engineer",
+    description:
+      "Backend systems, AI applications and practical software. Explore projects, experience, skills and resume.",
     type: "website",
-    siteName: "Mandy",
+    siteName: "Zamokuhle Masondo",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mandy",
-    description: "New pieces, photos, and quick orders on WhatsApp.",
+    title: "Zamokuhle Masondo — Software Engineer & AI Engineer",
+    description:
+      "Backend systems, AI applications and practical software. Explore projects, experience, skills and resume.",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0a0812",
+  themeColor: "#070a10",
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,

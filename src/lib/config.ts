@@ -1,199 +1,380 @@
-import type {
-  AppId,
-  Content,
-  Product,
-  SiteSettings,
-} from "./types";
+import type { Portfolio } from "./types";
 
-const FALLBACK: Content = {
-  site: {
-    name: "Mandy",
-    handle: "@mandy",
-    tagline: "Pieces I actually wear.",
-    location: "Lagos, Nigeria",
-    bio: [
-      "Hey, I am Mandy. I pick, style, and sell the pieces I keep reaching for.",
-      "Every order is packed by me and answered on WhatsApp.",
+export const portfolio: Portfolio = {
+  profile: {
+    name: "Zamokuhle Masondo",
+    title: "Software Engineer | AI Engineer | Python Developer",
+    location: "South Africa",
+    availability: "Open to remote opportunities worldwide.",
+    email: "zamokuhlemasondo6@gmail.com",
+    github: "https://github.com/Zamokuhle23",
+    githubUsername: "Zamokuhle23",
+    linkedin: "https://www.linkedin.com/in/zamokuhlemasondo/",
+    summary: [
+      "I'm a Software Engineer and AI Engineer with 4+ years of experience building backend systems, AI-powered applications and full-stack software.",
+      "My strongest areas are Python backend engineering, machine learning, generative AI, LLM applications, agentic systems and software architecture.",
+      "I enjoy building practical products, exploring difficult engineering problems and turning ideas into working software.",
+      "I hold a BSc in Software Engineering from Kazan Federal University, Russia, graduating with a 91.6% GPA.",
+      "Currently working remotely with an international engineering team at Talenteam.",
     ],
-    email: "",
-    whatsappLink: "",
-    socials: {
-      instagram: "",
-      tiktok: "",
-      facebook: "",
-    },
+    resumeSummary:
+      "Software Engineer with 4+ years of experience building backend systems, AI-powered applications and full-stack software. Strong expertise in Python, API development, distributed systems and generative AI, with additional experience in TypeScript and modern web technologies. Experienced in building LLM applications, RAG pipelines, AI agents and data-driven systems. Open-source contributor with experience working in remote international engineering teams.",
+    currently:
+      "AI Engineer at Talenteam · remote, international engineering team",
+    focus: "Python · LLMs · backend systems",
     wallpaper: "/media/wallpaper.jpg",
-    currency: "NGN",
+    resumeFile: "/resume.pdf",
   },
-  categories: [
-    { id: "tops", name: "Tops" },
-    { id: "hoodies", name: "Hoodies" },
-    { id: "prints", name: "Prints" },
-    { id: "bags", name: "Bags" },
+  projects: [
+    {
+      id: "autonomous-job-search",
+      name: "Autonomous Job Search Platform",
+      tagline: "AI-assisted job discovery and application workflows",
+      description: [
+        "An AI-assisted platform for discovering relevant job opportunities and automating parts of the job application workflow.",
+        "Includes scheduled job discovery, external integrations, persistent application state and browser-based workflows.",
+        "Designed with safeguards and tracking for autonomous actions. The architecture is relevant to autonomous agent platforms such as Hermes Agent.",
+      ],
+      technologies: [
+        "Python",
+        "Django",
+        "AI agents",
+        "APIs",
+        "Browser automation",
+      ],
+      status: "Ongoing",
+      statusTone: "active",
+      links: [],
+      accent: "from-[#0ea5e9] via-[#6366f1] to-[#8b5cf6]",
+    },
+    {
+      id: "llm-job-architecture",
+      name: "Fine-tuning LLM for Job Architecture",
+      tagline: "Domain-specific LLM adaptation for job architecture",
+      description: [
+        "Fine-tuning large language models for job architecture tasks.",
+      ],
+      technologies: ["LLMs", "Fine-tuning", "NLP"],
+      status: "Ongoing",
+      statusTone: "active",
+      links: [],
+      accent: "from-[#8b5cf6] via-[#6366f1] to-[#0ea5e9]",
+    },
+    {
+      id: "self-driving-car",
+      name: "Self-Driving Car",
+      tagline: "Camera-based autonomous steering on a Raspberry Pi",
+      description: [
+        "Self-driving RC car prototype built with a Raspberry Pi, camera input and a Keras end-to-end steering model.",
+        "Includes webcam frame capture, manual driving data collection, image preprocessing and GPIO motor control for real-time inference.",
+      ],
+      technologies: [
+        "Python",
+        "TensorFlow / Keras",
+        "OpenCV",
+        "Raspberry Pi GPIO",
+        "NumPy",
+      ],
+      status: "Public prototype",
+      statusTone: "prototype",
+      links: [
+        {
+          label: "Repository",
+          url: "https://github.com/Zamokuhle23/self_navigating",
+        },
+      ],
+      accent: "from-[#22d3ee] via-[#3b82f6] to-[#1e40af]",
+    },
+    {
+      id: "recommendation-engine",
+      name: "Recommendation Engine",
+      tagline: "Private recommendation systems project",
+      description: [
+        "A private recommendation engine project.",
+        "Details are available on request.",
+      ],
+      technologies: ["Recommendation systems", "Machine learning"],
+      status: "Private",
+      statusTone: "private",
+      links: [],
+      accent: "from-[#a855f7] via-[#7c3aed] to-[#312e81]",
+    },
+    {
+      id: "fundzaai",
+      name: "FundzaAI",
+      tagline: "AI-powered EGCSE and IGCSE exam preparation",
+      description: [
+        "AI-powered educational technology focused on EGCSE and IGCSE preparation.",
+        "Works with educational document ingestion, retrieval-augmented generation and adaptive learning.",
+        "Includes work involving Bayesian Knowledge Tracing and learner progress tracking.",
+      ],
+      technologies: [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "pgvector",
+        "RAG",
+        "AI",
+      ],
+      status: "Ongoing",
+      statusTone: "active",
+      links: [],
+      accent: "from-[#22c55e] via-[#0d9488] to-[#0f766e]",
+    },
+    {
+      id: "smartadapter",
+      name: "SmartAdapter",
+      tagline: "AI-assisted adaptive learning platform",
+      description: [
+        "AI-assisted adaptive learning platform with a modern web frontend and an AI-oriented backend.",
+        "Frontend built with Next.js, TypeScript and Tailwind CSS.",
+        "Backend work includes Django REST Framework, Django Channels, Celery, Redis, PostgreSQL and pgvector.",
+        "Includes RAG-based tutoring and adaptive learning concepts.",
+      ],
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Django REST Framework",
+        "Django Channels",
+        "Celery",
+        "Redis",
+        "PostgreSQL",
+        "pgvector",
+        "RAG",
+      ],
+      status: "Public repositories",
+      statusTone: "public",
+      links: [
+        {
+          label: "Frontend",
+          url: "https://github.com/Zamokuhle23/smartadapter",
+        },
+        {
+          label: "Backend",
+          url: "https://github.com/Zamokuhle23/smartadapterBackend",
+        },
+      ],
+      accent: "from-[#f59e0b] via-[#f97316] to-[#ef4444]",
+    },
+    {
+      id: "qinance",
+      name: "Qinance",
+      tagline: "Interoperable payment infrastructure",
+      description: [
+        "Founder-led interoperable payment infrastructure initiative.",
+        "Focused on API-driven integration and payment interoperability.",
+        "Built to prototype infrastructure for financial institutions and payment service providers.",
+        "Controlled prototype, not yet production-integrated with banks.",
+      ],
+      technologies: [
+        "Python",
+        "Django",
+        "APIs",
+        "Payment infrastructure",
+      ],
+      status: "Controlled prototype",
+      statusTone: "prototype",
+      links: [
+        {
+          label: "Backend",
+          url: "https://github.com/Zamokuhle23/Qinance-Backend",
+        },
+      ],
+      accent: "from-[#64748b] via-[#334155] to-[#0f172a]",
+    },
+    {
+      id: "hospital-management-api",
+      name: "Hospital Management API",
+      tagline: "Django REST API for doctors, patients and appointments",
+      description: [
+        "Django REST API for managing doctors, patients and appointments.",
+        "Includes model serializers, viewsets and unit tests for doctor signup, patient creation and appointment booking.",
+      ],
+      technologies: ["Python", "Django", "Django REST Framework", "SQLite"],
+      status: "Public repository",
+      statusTone: "public",
+      links: [
+        {
+          label: "Repository",
+          url: "https://github.com/Zamokuhle23/Ayulla",
+        },
+      ],
+      accent: "from-[#fb7185] via-[#e11d48] to-[#881337]",
+    },
   ],
-  products: [
+  skills: [
     {
-      id: "signature-tee",
-      name: "Signature Tee",
-      price: 25000,
-      categoryId: "tops",
-      tag: "New",
-      description:
-        "Heavyweight cotton tee with a relaxed drop shoulder and a soft washed finish.",
-      sizes: ["S", "M", "L", "XL"],
-      colors: ["Black", "Cream", "Sand"],
-      image: "",
-      gradient: "from-[#f7b267] via-[#f79d65] to-[#f4845f]",
-      active: true,
+      name: "Programming",
+      items: ["Python", "TypeScript", "JavaScript", "Java", "C++", "Go", "SQL"],
     },
     {
-      id: "soft-hoodie",
-      name: "Soft Hoodie",
-      price: 48000,
-      categoryId: "hoodies",
-      tag: "Best seller",
-      description:
-        "Brushed fleece hoodie, boxy fit, double-lined hood. Made for cold nights and long days.",
-      sizes: ["S", "M", "L", "XL"],
-      colors: ["Charcoal", "Bone", "Moss"],
-      image: "",
-      gradient: "from-[#8e9eab] via-[#667eea] to-[#4c51bf]",
-      active: true,
+      name: "Backend",
+      items: [
+        "Django",
+        "Django REST Framework",
+        "FastAPI",
+        "REST APIs",
+        "Asynchronous processing",
+      ],
     },
     {
-      id: "limited-print",
-      name: "Limited Print",
-      price: 18000,
-      categoryId: "prints",
-      tag: "Limited",
-      description:
-        "A small-run art print on textured matte paper. Signed and numbered by hand.",
-      sizes: ["A3", "A2"],
-      colors: ["Warm", "Cool"],
-      image: "",
-      gradient: "from-[#fbc2eb] via-[#a6c1ee] to-[#8b5cf6]",
-      active: true,
+      name: "AI / ML",
+      items: [
+        "Machine Learning",
+        "LLMs",
+        "RAG",
+        "NLP",
+        "Embeddings",
+        "Semantic search",
+        "AI agents",
+        "Tool-calling workflows",
+        "Model evaluation",
+      ],
     },
     {
-      id: "everyday-tote",
-      name: "Everyday Tote",
-      price: 15000,
-      categoryId: "bags",
-      tag: "Restock",
-      description:
-        "Sturdy canvas tote with an inside pocket. Fits a laptop, a bottle, and everything else.",
-      sizes: ["One size"],
-      colors: ["Natural", "Black"],
-      image: "",
-      gradient: "from-[#a8e063] via-[#56ab2f] to-[#2f8f46]",
-      active: true,
+      name: "Frontend",
+      items: ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"],
+    },
+    {
+      name: "Databases",
+      items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "pgvector"],
+    },
+    {
+      name: "Infrastructure",
+      items: [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "Linux",
+        "Terraform",
+        "Ansible",
+        "CI/CD",
+      ],
+    },
+    {
+      name: "Engineering",
+      items: [
+        "Git",
+        "GitHub Actions",
+        "Pytest",
+        "JUnit",
+        "API integration testing",
+        "System design",
+      ],
     },
   ],
-  photos: [
-    { id: "photo-01", src: "/photos/01.jpg", alt: "Portrait in the city" },
-    { id: "photo-02", src: "/photos/02.jpg", alt: "On the water at golden hour" },
-    { id: "photo-03", src: "/photos/03.jpg", alt: "Close-up portrait" },
-    { id: "photo-04", src: "/photos/04.jpg", alt: "Flowers in the sun" },
-    { id: "photo-05", src: "/photos/05.jpg", alt: "Golden hour glow" },
-    { id: "photo-06", src: "/photos/06.jpg", alt: "Behind the lens" },
-    { id: "photo-07", src: "/photos/07.jpg", alt: "Shooting on the street" },
-    { id: "photo-08", src: "/photos/08.jpg", alt: "Quiet moment by the sea" },
-    { id: "photo-09", src: "/photos/09.jpg", alt: "Out on the trail" },
+  experience: [
+    {
+      role: "AI Engineer",
+      company: "Talenteam",
+      period: "March 2024 – Present",
+      location: "Remote · UK-headquartered company",
+      bullets: [
+        "Build Python-based backend services and AI-powered applications in a distributed international engineering team.",
+        "Develop LLM and NLP workflows for processing unstructured information and generating structured insights.",
+        "Implement semantic search, embeddings and retrieval-based capabilities.",
+        "Design and maintain APIs and supporting data-processing components.",
+        "Test, evaluate and improve AI-powered functionality through iterative development.",
+        "Contribute to engineering quality, responsible AI practices and maintainable software.",
+      ],
+    },
+    {
+      role: "Founder & Lead AI Engineer",
+      company: "Qinance",
+      period: "2025 – Present",
+      location: "South Africa",
+      bullets: [
+        "Lead technical development of an interoperable payment infrastructure initiative.",
+        "Develop Python backend services and API components using Django and related technologies.",
+        "Work on backend architecture, data handling and secure service integration.",
+        "Build and test prototype functionality, taking ownership of technical implementation and problem-solving.",
+      ],
+    },
+    {
+      role: "Software Engineer",
+      company: "Kazan Federal University",
+      period: "2020 – 2023",
+      location: "Russia",
+      bullets: [
+        "Developed software engineering skills through academic and practical software development projects.",
+        "Applied programming, algorithms, data structures and software design principles to engineering problems.",
+        "Built a foundation in backend development, databases and systematic problem-solving.",
+      ],
+    },
   ],
+  education: {
+    degree: "BSc Software Engineering",
+    school: "Kazan Federal University",
+    location: "Russia",
+    period: "2019 – 2023",
+    gpa: "91.6%",
+    note: "Scholarship awarded based on Cambridge examination results, ranking among the top four nationally.",
+  },
+  certifications: [
+    {
+      issuer: "MIT Open Learning",
+      items: [
+        "Foundations of Data Analytics and Machine Learning",
+        "Supervised and Unsupervised Learning",
+        "Foundations of Neural Networks",
+        "Hands-on Deep Learning",
+        "Large Language Models",
+        "Multimodal AI",
+        "Generative AI and AI in Finance",
+      ],
+    },
+  ],
+  openSource: {
+    project: "Unify AI / Ivy",
+    summary:
+      "Designed and implemented functionality in the Unify AI open-source ecosystem, with contributions accepted into the project.",
+    details: [
+      "Contributed code to Ivy, the unified AI framework in the Unify AI ecosystem.",
+      "Designed and implemented functionality through the upstream review and merge process.",
+    ],
+    pullRequests: [
+      {
+        number: 19870,
+        url: "https://github.com/unifyai/ivy/pull/19870",
+        merged: "18 Aug 2023",
+      },
+      {
+        number: 21310,
+        url: "https://github.com/unifyai/ivy/pull/21310",
+        merged: "4 Aug 2023",
+      },
+    ],
+  },
   notifications: [
     {
-      id: "drop",
-      app: "shop",
-      appName: "Shop",
+      id: "contact",
+      app: "contact",
+      appName: "Contact",
       time: "now",
-      title: "New drop is live",
-      body: "Fresh pieces just landed. Tap to browse and order on WhatsApp.",
+      title: "Open to remote roles",
+      body: "Software Engineer · AI Engineer · available worldwide.",
     },
     {
-      id: "message",
-      app: "whatsapp",
-      appName: "WhatsApp",
-      time: "2m ago",
-      title: "Mandy",
-      body: "Hey! Need help with a size or an order? Message me directly.",
-    },
-    {
-      id: "photos",
-      app: "photos",
-      appName: "Photos",
+      id: "projects",
+      app: "projects",
+      appName: "Projects",
       time: "1h ago",
-      title: "Latest photos",
-      body: "Behind the scenes from the new shoot are up in Photos.",
+      title: "Selected work",
+      body: "AI platforms, backend systems and payment infrastructure.",
+    },
+    {
+      id: "resume",
+      app: "resume",
+      appName: "Resume",
+      time: "Today",
+      title: "Résumé ready",
+      body: "Experience, skills and a downloadable CV.",
     },
   ],
 };
 
-export function defaultContent(): Content {
-  return structuredClone(FALLBACK);
-}
-
-export function formatPrice(site: SiteSettings, value: number): string {
-  const price = Number.isFinite(value) ? value : 0;
-
-  try {
-    return new Intl.NumberFormat("en-NG", {
-      style: "currency",
-      currency: site.currency || "NGN",
-      maximumFractionDigits: price % 1 === 0 ? 0 : 2,
-    }).format(price);
-  } catch {
-    return `${site.currency || "NGN"} ${price.toLocaleString()}`;
-  }
-}
-
-export function externalUrl(site: SiteSettings, id: AppId): string | null {
-  switch (id) {
-    case "instagram":
-      return site.socials.instagram || null;
-    case "tiktok":
-      return site.socials.tiktok || null;
-    case "facebook":
-      return site.socials.facebook || null;
-    case "whatsapp":
-      return site.whatsappLink || null;
-    case "sayhi":
-      return site.whatsappLink
-        ? whatsappUrl(site, "Hi Mandy! I found your site and I have a question.")
-        : null;
-    default:
-      return null;
-  }
-}
-
-export function whatsappUrl(
-  site: SiteSettings,
-  message: string,
-): string | null {
-  if (!site.whatsappLink) return null;
-
-  try {
-    const url = new URL(site.whatsappLink);
-    url.searchParams.set("text", message);
-    return url.toString();
-  } catch {
-    return null;
-  }
-}
-
-export function orderMessage(
-  site: SiteSettings,
-  product: Product,
-  size: string,
-  color: string,
-  quantity: number,
-): string {
-  const unit = formatPrice(site, product.price);
-  const total = formatPrice(site, product.price * quantity);
-
-  return [
-    `Hi ${site.name}! I would like to order:`,
-    `${product.name} — ${unit}`,
-    `Colour: ${color} · Size: ${size} · Qty: ${quantity}`,
-    `Total: ${total} (${quantity} × ${unit})`,
-  ].join("\n");
+export function mailtoHref(email: string, subject: string): string {
+  return `mailto:${email}?subject=${encodeURIComponent(subject)}`;
 }

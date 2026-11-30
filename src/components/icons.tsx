@@ -2,125 +2,6 @@ type IconProps = {
   className?: string;
 };
 
-export function ShopGlyph({ className }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
-      <path
-        d="M6.2 8.4h11.6l-1.05 11.1a1.4 1.4 0 0 1-1.4 1.3H8.65a1.4 1.4 0 0 1-1.4-1.3L6.2 8.4Z"
-        stroke="white"
-        strokeWidth="1.7"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M9.1 9V7.1a2.9 2.9 0 0 1 5.8 0V9"
-        stroke="white"
-        strokeWidth="1.7"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
-
-export function PhotosGlyph({ className }: IconProps) {
-  const petals = [
-    "#f43f5e",
-    "#f97316",
-    "#facc15",
-    "#84cc16",
-    "#06b6d4",
-    "#3b82f6",
-    "#8b5cf6",
-    "#ec4899",
-  ];
-
-  return (
-    <svg viewBox="0 0 48 48" className={className} aria-hidden>
-      {petals.map((color, index) => (
-        <ellipse
-          key={color}
-          cx="24"
-          cy="13.5"
-          rx="6.2"
-          ry="10.5"
-          fill={color}
-          transform={`rotate(${index * 45} 24 24)`}
-          opacity="0.92"
-        />
-      ))}
-      <circle cx="24" cy="24" r="4.4" fill="#ffffff" />
-    </svg>
-  );
-}
-
-export function WhatsAppGlyph({ className }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
-      <path
-        d="M12 21a9 9 0 1 0-7.4-3.9L3.4 21l4-1.1A9 9 0 0 0 12 21Z"
-        stroke="white"
-        strokeWidth="1.6"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M9.1 8.2c.2-.4.5-.4.8-.4h.6c.2 0 .5 0 .7.5l.8 1.9c.1.2 0 .5-.1.7l-.6.7c-.1.2-.2.4 0 .7.4.7 1 1.4 1.8 1.9.3.2.5.2.7 0l.8-.8c.2-.2.5-.2.7-.1l1.9.9c.3.1.4.3.4.6 0 .6-.3 1.5-.9 1.9-.5.4-1.3.6-2.2.3-1.4-.4-3-1.3-4.4-2.7-1.3-1.3-2.1-2.7-2.4-3.8-.2-.9.1-1.8.5-2.3Z"
-        fill="white"
-      />
-    </svg>
-  );
-}
-
-export function InstagramGlyph({ className }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
-      <rect
-        x="3.6"
-        y="3.6"
-        width="16.8"
-        height="16.8"
-        rx="5.2"
-        stroke="white"
-        strokeWidth="1.8"
-      />
-      <circle cx="12" cy="12" r="4" stroke="white" strokeWidth="1.8" />
-      <circle cx="17.1" cy="6.9" r="1.2" fill="white" />
-    </svg>
-  );
-}
-
-export function TikTokGlyph({ className }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" className={className} aria-hidden>
-      <g transform="translate(-1.1 -0.5)">
-        <path
-          d="M14 3v9.4a3.4 3.4 0 1 1-3-3.37V6.16l7-1.5V3Z"
-          fill="#25f4ee"
-        />
-      </g>
-      <g transform="translate(1.1 0.5)">
-        <path
-          d="M14 3v9.4a3.4 3.4 0 1 1-3-3.37V6.16l7-1.5V3Z"
-          fill="#fe2c55"
-        />
-      </g>
-      <path
-        d="M14 3v9.4a3.4 3.4 0 1 1-3-3.37V6.16l7-1.5V3Z"
-        fill="white"
-      />
-    </svg>
-  );
-}
-
-export function FacebookGlyph({ className }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" className={className} aria-hidden>
-      <path
-        d="M13.6 21.5v-7.3h2.5l.4-2.9h-2.9V9.4c0-.83.23-1.4 1.43-1.4h1.53V5.4c-.26-.04-1.18-.11-2.25-.11-2.23 0-3.76 1.36-3.76 3.86v2.15H8v2.9h2.6v7.3h3Z"
-        fill="white"
-      />
-    </svg>
-  );
-}
-
 export function UserGlyph({ className }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
@@ -135,18 +16,199 @@ export function UserGlyph({ className }: IconProps) {
   );
 }
 
-export function ChatGlyph({ className }: IconProps) {
+export function CodeGlyph({ className }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
       <path
-        d="M20.4 11.6c0 4-3.7 7.2-8.3 7.2-.9 0-1.8-.1-2.6-.4L4.6 20l1.1-3.5a6.8 6.8 0 0 1-2.1-4.9c0-4 3.7-7.2 8.4-7.2s8.4 3.2 8.4 7.2Z"
+        d="m8.2 7.2-4.4 4.8 4.4 4.8M15.8 7.2l4.4 4.8-4.4 4.8M13.4 5.8l-2.8 12.4"
+        stroke="white"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export function GitHubGlyph({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden>
+      <path
+        d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
+
+export function LinkedInGlyph({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden>
+      <path
+        d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.55V9h3.57v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0h.01Z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
+
+export function DocumentGlyph({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+      <path
+        d="M7 3.5h6.2L18 8.3v12.2H7V3.5Z"
         stroke="white"
         strokeWidth="1.6"
         strokeLinejoin="round"
       />
-      <circle cx="8.4" cy="11.6" r="1.1" fill="white" />
-      <circle cx="12.1" cy="11.6" r="1.1" fill="white" />
-      <circle cx="15.8" cy="11.6" r="1.1" fill="white" />
+      <path
+        d="M13.2 3.5v4.8H18M9.4 12h6M9.4 15.2h6M9.4 18.4h3.6"
+        stroke="white"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
+export function LayersGlyph({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+      <path
+        d="m12 3.8 8 4.4-8 4.4-8-4.4 8-4.4Z"
+        stroke="white"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+      <path
+        d="m4 12 8 4.4 8-4.4M4 15.8 12 20.2l8-4.4"
+        stroke="white"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export function BriefcaseGlyph({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+      <rect
+        x="3.8"
+        y="7.4"
+        width="16.4"
+        height="11.2"
+        rx="2.4"
+        stroke="white"
+        strokeWidth="1.6"
+      />
+      <path
+        d="M9 7.2V5.8a1.4 1.4 0 0 1 1.4-1.4h3.2A1.4 1.4 0 0 1 15 5.8v1.4M3.8 11.8h16.4"
+        stroke="white"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+      <path
+        d="M10.2 11.8h3.6v2.8h-3.6z"
+        stroke="white"
+        strokeWidth="1.4"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export function MailGlyph({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+      <rect
+        x="3.4"
+        y="5.6"
+        width="17.2"
+        height="12.8"
+        rx="2.4"
+        stroke="white"
+        strokeWidth="1.6"
+      />
+      <path
+        d="m4.6 7.2 7.4 5.4 7.4-5.4"
+        stroke="white"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export function BranchGlyph({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+      <circle cx="7" cy="5.6" r="2.2" stroke="white" strokeWidth="1.6" />
+      <circle cx="7" cy="18.4" r="2.2" stroke="white" strokeWidth="1.6" />
+      <circle cx="17" cy="9" r="2.2" stroke="white" strokeWidth="1.6" />
+      <path
+        d="M7 7.8v8.4M7 12h4.6a5.4 5.4 0 0 0 5.4-5.4v-.4"
+        stroke="white"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
+export function HomeIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+      <path
+        d="m3.6 10.4 8.4-6.8 8.4 6.8v8.2a1.4 1.4 0 0 1-1.4 1.4H5a1.4 1.4 0 0 1-1.4-1.4v-8.2Z"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M9.4 20v-5.2h5.2V20"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export function DownloadIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+      <path
+        d="M12 3.8v10.4m0 0 3.6-3.6M12 14.2 8.4 10.6M4.6 17.2v1.6a1.4 1.4 0 0 0 1.4 1.4h12a1.4 1.4 0 0 0 1.4-1.4v-1.6"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export function CopyIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+      <rect
+        x="8.4"
+        y="8.4"
+        width="11.2"
+        height="11.2"
+        rx="2"
+        stroke="currentColor"
+        strokeWidth="1.7"
+      />
+      <path
+        d="M15.6 8.2V6.4a2 2 0 0 0-2-2H6.4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 2 2h1.8"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }
@@ -202,27 +264,6 @@ export function ArrowUpRight({ className }: IconProps) {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-    </svg>
-  );
-}
-
-export function PlusIcon({ className }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
-      <path
-        d="M12 5v14M5 12h14"
-        stroke="currentColor"
-        strokeWidth="1.9"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
-
-export function MinusIcon({ className }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
-      <path d="M5 12h14" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" />
     </svg>
   );
 }

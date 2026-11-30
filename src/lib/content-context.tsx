@@ -1,44 +1,19 @@
 "use client";
 
-import {
-  createContext,
-  useContext,
-  useEffect,
-  useState,
-  type ReactNode,
-} from "react";
-import { fetchPublicContent } from "./api";
-import { defaultContent } from "./config";
-import type { Content } from "./types";
+import { createContext, useContext, type ReactNode } from "react";
+import { portfolio } from "./config";
+import type { Portfolio } from "./types";
 
-const fallback = defaultContent();
-const ContentContext = createContext<Content>(fallback);
+const PortfolioContext = createContext<Portfolio>(portfolio);
 
 export function ContentProvider({ children }: { children: ReactNode }) {
-  const [content, setContent] = useState<Content>(fallback);
-
-  useEffect(() => {
-    const controller = new AbortController();
-
-    fetchPublicContent(controller.signal)
-      .then((next) => setContent(next))
-      .catch((error: unknown) => {
-        if (error instanceof DOMException && error.name === "AbortError") {
-          return;
-        }
-        console.warn("Using fallback site content.", error);
-      });
-
-    return () => controller.abort();
-  }, []);
-
   return (
-    <ContentContext.Provider value={content}>
+    <PortfolioContext.Provider value={portfolio}>
       {children}
-    </ContentContext.Provider>
+    </PortfolioContext.Provider>
   );
 }
 
-export function useContent(): Content {
-  return useContext(ContentContext);
+export function useContent(): Portfolio {
+  return useContext(PortfolioContext);
 }
