@@ -6,7 +6,7 @@ export const portfolio: Portfolio = {
     title: "Software Engineer | AI Engineer | Python Developer",
     location: "South Africa",
     availability: "Open to remote opportunities worldwide.",
-    email: "zamokuhlemasondo6@gmail.com",
+    email: "sibusisomsnd@gmail.com",
     github: "https://github.com/Zamokuhle23",
     githubUsername: "Zamokuhle23",
     linkedin: "https://www.linkedin.com/in/zamokuhlemasondo/",
